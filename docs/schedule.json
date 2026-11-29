@@ -1,9 +1,9 @@
 {
  "source": "mindbody-widget",
  "widget": "b667859216f",
- "fetched": "2026-11-28T18:15:22.604Z",
- "from": "2026-11-28",
- "to": "2026-12-05",
+ "fetched": "2026-11-29T18:42:41.185Z",
+ "from": "2026-11-29",
+ "to": "2026-12-06",
  "types": [
   "Boxing",
   "Hammer Hip House Boxing"
@@ -138,7 +138,7 @@
    "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 14,
    "bookable": true
   },
   {
