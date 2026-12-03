@@ -1,68 +1,24 @@
 {
  "source": "mindbody-widget",
  "widget": "b667859216f",
- "fetched": "2026-12-02T07:59:47.040Z",
- "from": "2026-12-02",
- "to": "2026-12-09",
+ "fetched": "2026-12-03T12:38:11.692Z",
+ "from": "2026-12-03",
+ "to": "2026-12-10",
  "types": [
   "Boxing",
   "Hammer Hip House Boxing"
  ],
  "classes": [
   {
-   "date": "2026-12-02",
-   "start": "07:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "teijon Price",
-   "regular": null,
-   "cancelled": false,
-   "spots": 11,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-02",
-   "start": "12:00",
-   "mins": 60,
-   "name": "Hammer Hip House Boxing",
-   "coach": "Johnny Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 8,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-02",
-   "start": "17:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "JJ Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 14,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-02",
-   "start": "18:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "JJ Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 13,
-   "bookable": true
-  },
-  {
    "date": "2026-12-03",
    "start": "07:00",
    "mins": 60,
    "name": "Boxing",
-   "coach": "teijon Price",
+   "coach": "Johnny Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
-   "bookable": true
+   "spots": 13,
+   "bookable": false
   },
   {
    "date": "2026-12-03",
@@ -83,7 +39,7 @@
    "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 12,
    "bookable": true
   },
   {
@@ -113,7 +69,7 @@
    "start": "12:00",
    "mins": 60,
    "name": "Hammer Hip House Boxing",
-   "coach": "JJ Higgins",
+   "coach": "Johnny Higgins",
    "regular": null,
    "cancelled": false,
    "spots": 9,
@@ -149,7 +105,7 @@
    "coach": "Johnny Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 14,
+   "spots": 13,
    "bookable": true
   },
   {
@@ -275,6 +231,50 @@
   },
   {
    "date": "2026-12-09",
+   "start": "18:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-10",
+   "start": "07:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "teijon Price",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-10",
+   "start": "12:00",
+   "mins": 60,
+   "name": "Hammer Hip House Boxing",
+   "coach": "Johnny Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 10,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-10",
+   "start": "17:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-10",
    "start": "18:00",
    "mins": 60,
    "name": "Boxing",
