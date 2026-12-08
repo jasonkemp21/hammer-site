@@ -1,47 +1,14 @@
 {
  "source": "mindbody-widget",
  "widget": "b667859216f",
- "fetched": "2026-12-07T23:50:20.603Z",
- "from": "2026-12-07",
- "to": "2026-12-13",
+ "fetched": "2026-12-08T21:56:57.699Z",
+ "from": "2026-12-08",
+ "to": "2026-12-14",
  "types": [
   "Boxing",
   "Hammer Hip House Boxing"
  ],
  "classes": [
-  {
-   "date": "2026-12-07",
-   "start": "18:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "JJ Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 10,
-   "bookable": false
-  },
-  {
-   "date": "2026-12-08",
-   "start": "07:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "teijon Price",
-   "regular": null,
-   "cancelled": false,
-   "spots": 14,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-08",
-   "start": "12:00",
-   "mins": 60,
-   "name": "Hammer Hip House Boxing",
-   "coach": "Johnny Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 10,
-   "bookable": true
-  },
   {
    "date": "2026-12-08",
    "start": "17:00",
@@ -61,7 +28,7 @@
    "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 14,
+   "spots": 11,
    "bookable": true
   },
   {
@@ -116,7 +83,7 @@
    "coach": "teijon Price",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 14,
    "bookable": true
   },
   {
@@ -149,7 +116,7 @@
    "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 13,
+   "spots": 14,
    "bookable": true
   },
   {
@@ -202,6 +169,50 @@
    "mins": 60,
    "name": "Boxing",
    "coach": "Johnny Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-14",
+   "start": "07:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "teijon Price",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-14",
+   "start": "12:00",
+   "mins": 60,
+   "name": "Hammer Hip House Boxing",
+   "coach": "Johnny Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 10,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-14",
+   "start": "17:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2026-12-14",
+   "start": "18:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
    "spots": 15,
