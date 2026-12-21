@@ -1,36 +1,14 @@
 {
  "source": "mindbody-widget",
  "widget": "b667859216f",
- "fetched": "2026-12-20T15:41:45.547Z",
- "from": "2026-12-20",
- "to": "2026-12-26",
+ "fetched": "2026-12-21T19:49:48.031Z",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
  "types": [
   "Boxing",
   "Hammer Hip House Boxing"
  ],
  "classes": [
-  {
-   "date": "2026-12-21",
-   "start": "07:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "teijon Price",
-   "regular": null,
-   "cancelled": false,
-   "spots": 15,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-21",
-   "start": "12:00",
-   "mins": 60,
-   "name": "Hammer Hip House Boxing",
-   "coach": "Johnny Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 10,
-   "bookable": true
-  },
   {
    "date": "2026-12-21",
    "start": "17:00",
@@ -47,7 +25,7 @@
    "start": "18:00",
    "mins": 60,
    "name": "Boxing",
-   "coach": "JJ Higgins",
+   "coach": "Sam Smith",
    "regular": null,
    "cancelled": false,
    "spots": 15,
@@ -61,7 +39,7 @@
    "coach": "teijon Price",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 14,
    "bookable": true
   },
   {
@@ -237,7 +215,7 @@
    "coach": "Johnny Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 14,
    "bookable": true
   }
  ]
