@@ -1,47 +1,14 @@
 {
  "source": "mindbody-widget",
  "widget": "b667859216f",
- "fetched": "2026-12-30T21:40:00.998Z",
- "from": "2026-12-30",
- "to": "2027-01-05",
+ "fetched": "2026-12-31T17:55:16.516Z",
+ "from": "2026-12-31",
+ "to": "2027-01-06",
  "types": [
-  "Boxing",
-  "Hammer Hip House Boxing"
+  "Hammer Hip House Boxing",
+  "Boxing"
  ],
  "classes": [
-  {
-   "date": "2026-12-30",
-   "start": "17:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "JJ Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 14,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-30",
-   "start": "18:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": "JJ Higgins",
-   "regular": null,
-   "cancelled": false,
-   "spots": 14,
-   "bookable": true
-  },
-  {
-   "date": "2026-12-31",
-   "start": "07:00",
-   "mins": 60,
-   "name": "Boxing",
-   "coach": null,
-   "regular": null,
-   "cancelled": true,
-   "spots": 15,
-   "bookable": true
-  },
   {
    "date": "2026-12-31",
    "start": "12:00",
@@ -51,7 +18,7 @@
    "regular": null,
    "cancelled": true,
    "spots": 10,
-   "bookable": true
+   "bookable": false
   },
   {
    "date": "2026-12-31",
@@ -171,7 +138,7 @@
    "coach": "JJ Higgins",
    "regular": null,
    "cancelled": false,
-   "spots": 15,
+   "spots": 14,
    "bookable": true
   },
   {
@@ -209,6 +176,50 @@
   },
   {
    "date": "2027-01-05",
+   "start": "18:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2027-01-06",
+   "start": "07:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "teijon Price",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2027-01-06",
+   "start": "12:00",
+   "mins": 60,
+   "name": "Hammer Hip House Boxing",
+   "coach": "Johnny Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 10,
+   "bookable": true
+  },
+  {
+   "date": "2027-01-06",
+   "start": "17:00",
+   "mins": 60,
+   "name": "Boxing",
+   "coach": "JJ Higgins",
+   "regular": null,
+   "cancelled": false,
+   "spots": 15,
+   "bookable": true
+  },
+  {
+   "date": "2027-01-06",
    "start": "18:00",
    "mins": 60,
    "name": "Boxing",
